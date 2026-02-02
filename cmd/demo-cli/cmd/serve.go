@@ -10,8 +10,8 @@ import (
 
 var serveCmd = &cobra.Command{
 	Use:   "serve",
-	Short: "Starts the HTTP server",
-	Long:  `Starts the HTTP server to serve the frontend and the API.`,
+	Short: "Starts the development server.",
+	Long:  `The serve command starts a development server that serves the frontend and the API.`,
 	Run: func(cmd *cobra.Command, args []string) {
 		http.HandleFunc("/api/v1/demo", func(w http.ResponseWriter, r *http.Request) {
 			fmt.Fprintf(w, "Hello, world!")
